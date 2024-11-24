@@ -6,7 +6,7 @@ Kubernetes (k8s) is a distributed Operating System with many reliability feature
 
 Most k8s ideas came from Google's internal "Borg" platform, so it mostly solves large company size problems:
 
-* standardised way to deploy many applications of many teams across many servers
+* [standardised way to deploy many applications of many teams across many servers](https://github.com/guschris/problems/wiki/Manage-and-operate-hundreds-of-applications-efficiently)
 * efficient usage of hardware, i.e. lightweight containers not heavyweight VMs
 * [staged-rollout of application changes, e.g. web sites can be upgraded without loss of service](https://github.com/guschris/problems/wiki/Deploy-website-updates-without-downtime)
 * [scaling applications to deal with high load](https://github.com/guschris/problems/wiki/Keep-website-response-time-acceptable-during-traffic-peaks) 
