@@ -8,8 +8,8 @@ Most k8s ideas came from Google's internal "Borg" platform, so it mostly solves 
 
 * standardised way to deploy many applications of many teams across many servers
 * efficient usage of hardware, i.e. lightweight containers not heavyweight VMs
-* staged-rollout of application changes, e.g. web sites can be upgraded without loss of service
-* scaling applications to deal with high load (and scaling down)
+* [staged-rollout of application changes, e.g. web sites can be upgraded without loss of service](https://github.com/guschris/problems/wiki/Deploy-website-updates-without-downtime)
+* [scaling applications to deal with high load](https://github.com/guschris/problems/wiki/Keep-website-response-time-acceptable-during-traffic-peaks) 
 * automatic monitoring and restarting of failed services, deals with both hardware and software failures
 
 ### Unsuitable for
